@@ -6,7 +6,7 @@
 
 PassOP is a secure and intuitive password manager built with the MERN stack. It provides a user-friendly interface to store, manage, and retrieve your website credentials, ensuring you never have to remember a password again. This project demonstrates a full-stack application with a React frontend, a Node.js/Express backend, and a MongoDB database for persistent storage.
 
-**Live Demo:** [Link to your deployed application] <!-- Add your live demo link here if you have one -->
+ <!-- Add your live demo link here if you have one -->
 
 ---
 
